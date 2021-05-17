@@ -6,7 +6,7 @@ Ustawienia własne Starter zapisuje w pliku `starter/starter.ini`. Poszczególne
 * **ShowAI** [`yes`,`no`] opcja _Pokazuj pociągi AI_ zaznaczona na start.
 * **AutoExpandTree** [`yes`,`no`] opcja _Auto-rozwijanie drzewka scenerii_ zaznaczona na start.
 * **HideArchival** [`yes`,`no`] opcja _Ukryj scenariusze archiwalne_ zaznaczona na start.
-* **UART** [ciąg] parametr zapamiętuje wartość ustawienia _UART_ na czas wyłączenia komunikacji UART.
+* **UART** [string] parametr zapamiętuje wartość ustawienia _UART_ na czas wyłączenia komunikacji UART.
 * **SortByVehicleName** [`yes`,`no`] domyślnie zaznaczona opcja sortowania składów w magazynie
 * *  `yes` sortuje wg nazwy pojazdu, `no` sortuje wg nazwy toru
 * **Battery** startowy stan baterii w pojeździe użytkownika `0` - domyślnie, `1` - zawsze wyłączona, `2` - zawsze włączona
