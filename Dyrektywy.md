@@ -16,3 +16,4 @@ Należy je umieścić wewnątrz definicji `trainset`.
 * `//$r` nazwa pliku rozkładu `scenery/*.txt`
 * `//$il` nazwa dedykowanego logo ładowania dla wybranego scenariusza z folderu `textures/logo`.
 * `//$it` nazwa dedykowanej miniaturki wraz z rozszerzeniem dla wybranego scenariusza wyświetlanej w Starterze z folderu `scenery/images`.
+* `//$decor` skład dekoracyjny, nie biorący udziału w realizacji scenariusza.
